@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Final-Test</title>
+</head>
+
+<body>
+    <div class="container">
+        <button class="start-btn">Bắt đầu</button>
+        <div class="status">YOU WIN!</div>
+        <div class="main">
+            <div class="board">
+                <div class="card bg-green-100 text-green-500 " data-index = "0">1</div>
+                <div class="card bg-red-100 text-red-500 " data-index = "1">2</div>
+                <div class="card bg-blue-100 text-blue-500 " data-index = "2">3</div>
+                <div class="card bg-purple-100 text-purple-500 "data-index = "3">4</div>
+                <div class="card bg-yellow-100 text-yellow-500 " data-index = "4">5</div>
+                <div class="card bg-pink-100 text-pink-500 " data-index = "5">6</div>
+                <div class="card bg-indigo-100 text-indigo-500 " data-index = "6">7</div>
+                <div class="card bg-gray-100 text-gray-500 " data-index = "7">8</div>
+                <div class="card bg-emerald-100 text-emerald-500 " data-index = "8">9</div>
+                <div class="card bg-amber-100 text-amber-500 " data-index = "9">10</div>
+                <div class="card bg-lime-100 text-lime-500 " data-index = "10">11</div>
+                <div class="card empty bg-black text-cyan-500" data-index = "11"></div>
+            </div>
+            <div class="sidebar">
+
+                <div class="box">
+                    <div>Đồng Hồ</div>
+                    <div class="timer">00:00</div>
+                </div>
+
+                <div class="box guide">
+                    <div>Hướng Dẫn Di Chuyển</div>
+
+                    <div class="key-warpper">
+                        <div></div>
+                        <div class="key">↑</div>
+                        <div></div>
+                        <div class="key">←</div>
+                        <div class="key">↓</div>
+                        <div class="key">→</div>
+                        <div></div>
+                        <div class="key">W</div>
+                        <div></div>
+                        <div class="key">A</div>
+                        <div class="key">S</div>
+                        <div class="key">D</div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        <div class="history">
+            <h4>Lịch Sử Lượt Chơi</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Bước đi</th>
+                        <th>Thời gian</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td class="moving">0</td>
+                        <td class="time-final">00:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
